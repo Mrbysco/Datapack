@@ -25,5 +25,8 @@
     "vitepress": "^1.6.4",
     "vitepress-plugin-mermaid": "^2.0.17",
     "esbuild": ">=0.25.0"
+  },
+  "overrides": {
+    "vite": "^6.4.6"
   }
 }
